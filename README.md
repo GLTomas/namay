@@ -1,6 +1,6 @@
 # Namay.lt
 
-Idea-validation landing page for [Namay](https://namay.lt) — a long-term rental platform being built in Lithuania.
+Idea-validation landing page for [Namay](https://namay.lt) — a long-term rental platform being built in Lithuania. 
 
 ## Tech Stack
 
