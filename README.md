@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Namay.lt
+
+Idea-validation landing page for [Namay](https://namay.lt) — a long-term rental platform being built in Lithuania.
+
+## Tech Stack
+
+- Next.js 15 (App Router)
+- TypeScript
+- Tailwind CSS
+- Static export (GitHub Pages compatible)
+- Formspree for email collection
+- Google Analytics 4 (optional)
 
 ## Getting Started
 
-First, run the development server:
+1. Install dependencies:
+
+```bash
+npm install
+```
+
+2. Copy environment variables:
+
+```bash
+cp .env.example .env.local
+```
+
+3. Update `.env.local` with your values:
+
+- `NEXT_PUBLIC_FORMSPREE_ENDPOINT` — your Formspree form URL
+- `NEXT_PUBLIC_GA_MEASUREMENT_ID` — your GA4 measurement ID (optional)
+
+4. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+Static files are output to the `out/` directory.
 
-To learn more about Next.js, take a look at the following resources:
+## Deploy to GitHub Pages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Push this repository to GitHub
+2. Enable GitHub Pages: Settings → Pages → Source: **GitHub Actions**
+3. Add repository secrets (optional):
+   - `NEXT_PUBLIC_FORMSPREE_ENDPOINT`
+   - `NEXT_PUBLIC_GA_MEASUREMENT_ID`
+4. Configure custom domain `namay.lt` in Pages settings (CNAME file included in `public/`)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The site deploys automatically on push to `main`.
 
-## Deploy on Vercel
+## Form Fields
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Submissions include:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Field | Description |
+|-------|-------------|
+| `email` | User email address |
+| `role` | `tenant` or `landlord` |
+| `role_label` | Lithuanian role label |
+| `source` | `hero` or `validation` |
+| `feedback` | Optional feedback (validation form only) |
+
+## Analytics Events
+
+When GA4 is configured, the following events are tracked:
+
+- `page_view` — page load
+- `role_select` — role toggle click
+- `signup_submit` — successful form submission
+
+Conversion rate can be computed in GA4 as `signup_submit` / `page_view`.
+
+## License
+
+Private — all rights reserved.

@@ -1,0 +1,10 @@
+<svg width="900" height="240" viewBox="0 0 900 240" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(40,20)">
+    <rect width="200" height="200" rx="44" fill="#161B33"/>
+    <path d="M62,144 L62,90 C62,67.4 79.7,54 100,54 C120.3,54 138,67.4 138,90 L138,144"
+          fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="100" cy="101" r="10" fill="#FF6557"/>
+  </g>
+  <text x="278" y="148" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="700"
+        font-size="98" letter-spacing="-2" fill="#161B33">Namay</text>
+</svg>
