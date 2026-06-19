@@ -1,25 +1,24 @@
 "use client";
 
+import Link from "next/link";
 import { Logo } from "@/components/Logo";
 
 export function LogoLink() {
   function handleClick(event: React.MouseEvent<HTMLAnchorElement>) {
-    event.preventDefault();
-
     const isHome =
       window.location.pathname === "/" || window.location.pathname === "";
 
-    if (isHome) {
-      window.location.reload();
+    if (!isHome) {
       return;
     }
 
-    window.location.href = "/";
+    event.preventDefault();
+    window.location.reload();
   }
 
   return (
-    <a href="/" onClick={handleClick} aria-label="Namay pradžia">
+    <Link href="/" onClick={handleClick} aria-label="Namay pradžia">
       <Logo height={44} />
-    </a>
+    </Link>
   );
 }
