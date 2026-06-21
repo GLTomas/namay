@@ -88,7 +88,7 @@ export function EmailSignupForm({
           Ačiū! Esate laukiančiųjų sąraše.
         </p>
         <p className="mt-1 text-sm text-muted">
-          Pranešime, kai Namay bus pasiruošęs paleidimui.
+          Pranešime, kai Hauzy bus pasiruošęs paleidimui.
         </p>
       </div>
     );

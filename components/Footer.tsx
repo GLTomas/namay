@@ -11,7 +11,7 @@ export function Footer() {
           Kuriame paprastesnę ilgalaikės nuomos patirtį Lietuvoje.
         </p>
         <p className="mt-6 text-xs text-muted">
-          Jūsų el. paštą naudosime tik informacijai apie Namay.
+          Jūsų el. paštą naudosime tik informacijai apie Hauzy.
         </p>
       </div>
     </footer>

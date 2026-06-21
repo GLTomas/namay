@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 const siteUrl = "https://namay.lt";
-const title = "Namay – Paprastesnė ilgalaikė būsto nuoma";
+const title = "Hauzy – Paprastesnė ilgalaikė būsto nuoma";
 const description =
   "Kuriame naują ilgalaikės būsto nuomos platformą Lietuvoje. Prisijunk prie laukiančiųjų sąrašo.";
 
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title,
     description,
     url: siteUrl,
-    siteName: "Namay",
+    siteName: "Hauzy",
     locale: "lt_LT",
     type: "website",
   },
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: "/logo/namay-icon.svg",
-    apple: "/logo/namay-icon.svg",
+    icon: "/logo/hauzy-icon.svg",
+    apple: "/logo/hauzy-icon.svg",
   },
 };
 

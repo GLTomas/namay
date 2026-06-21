@@ -43,7 +43,7 @@ export async function submitSignup(
     body: JSON.stringify({
       email: payload.email,
       _replyto: payload.email,
-      _subject: `Namay laukiančiųjų sąrašas (${payload.role_label})`,
+      _subject: `Hauzy laukiančiųjų sąrašas (${payload.role_label})`,
       role: payload.role,
       role_label: payload.role_label,
       source: payload.source,

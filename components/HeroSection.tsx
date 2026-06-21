@@ -13,13 +13,12 @@ export function HeroSection() {
         </p>
 
         <div className="animate-fade-up animation-delay-200 mx-auto mt-10 max-w-md rounded-2xl border border-border bg-surface p-6 shadow-md">
-          <EmailSignupForm variant="hero" submitLabel="Gauti naujienas" />
+          <EmailSignupForm variant="hero" submitLabel="Prisijungti prie laukiančiųjų sąrašo" />
+          <p className="mt-4 text-center text-xs leading-relaxed text-muted">
+            Pirmieji naudotojai gaus galimybę testuoti platformą prieš oficialų
+            paleidimą.
+          </p>
         </div>
-
-        <p className="animate-fade-up animation-delay-300 mx-auto mt-4 max-w-md text-sm text-muted">
-          Prisijunk prie laukiančiųjų sąrašo ir pirmasis sužinok apie Namay
-          paleidimą.
-        </p>
       </div>
     </section>
   );

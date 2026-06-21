@@ -17,7 +17,7 @@ export function LogoLink() {
   }
 
   return (
-    <Link href="/" onClick={handleClick} aria-label="Namay pradžia">
+    <Link href="/" onClick={handleClick} aria-label="Hauzy pradžia">
       <Logo height={44} />
     </Link>
   );

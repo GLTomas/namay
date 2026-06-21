@@ -1,6 +1,6 @@
-# Namay.lt
+# Hauzy
 
-Idea-validation landing page for [Namay](https://namay.lt) — a long-term rental platform being built in Lithuania. 
+Idea-validation landing page for [Hauzy](https://namay.lt) — a long-term rental platform being built in Lithuania.
 
 ## Tech Stack
 
@@ -53,7 +53,7 @@ Static files are output to the `out/` directory.
 3. Add repository secrets (optional):
    - `NEXT_PUBLIC_FORMSPREE_ENDPOINT`
    - `NEXT_PUBLIC_GA_MEASUREMENT_ID`
-4. Configure custom domain `namay.lt` in Pages settings (CNAME file included in `public/`)
+4. Configure custom domain in Pages settings (CNAME file included in `public/`)
 
 The site deploys automatically on push to `main`.
 
@@ -66,8 +66,7 @@ Submissions include:
 | `email` | User email address |
 | `role` | `tenant` or `landlord` |
 | `role_label` | Lithuanian role label |
-| `source` | `hero` or `validation` |
-| `feedback` | Optional feedback (validation form only) |
+| `source` | `hero` |
 
 ## Analytics Events
 

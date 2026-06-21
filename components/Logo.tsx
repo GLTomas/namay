@@ -13,8 +13,8 @@ export function Logo({
     return (
       // eslint-disable-next-line @next/next/no-img-element
       <img
-        src="/logo/namay-icon.svg"
-        alt="Namay"
+        src="/logo/hauzy-icon.svg"
+        alt="Hauzy"
         height={height}
         width={height}
         className={className}
@@ -27,8 +27,8 @@ export function Logo({
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src="/logo/namay-logo-horizontal.svg"
-      alt="Namay"
+      src="/logo/hauzy-logo-horizontal.svg"
+      alt="Hauzy"
       height={height}
       width={width}
       className={className}
